@@ -1,0 +1,2 @@
+<x-app-layout><x-slot name="header"><div class="flex justify-between"><h2 class="font-semibold text-xl">Blog Posts</h2><a href="{{ route('admin.blog-posts.create') }}">New</a></div></x-slot>
+<div class="p-6 bg-white max-w-7xl mx-auto mt-6 rounded shadow">@foreach($items as $item)<div class="border-b py-2"><a href="{{ route('admin.blog-posts.edit',$item) }}">{{ $item->title }}</a></div>@endforeach {{ $items->links() }}</div></x-app-layout>

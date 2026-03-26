@@ -1,0 +1,2 @@
+<x-app-layout><x-slot name="header"><div class="flex justify-between"><h2 class="font-semibold text-xl">Media</h2><a href="{{ route('admin.media.create') }}">Upload</a></div></x-slot>
+<div class="p-6 bg-white max-w-7xl mx-auto mt-6 rounded shadow">@foreach($items as $item)<div class="border-b py-2">{{ $item->name }} - <code>{{ $item->file_path }}</code></div>@endforeach {{ $items->links() }}</div></x-app-layout>

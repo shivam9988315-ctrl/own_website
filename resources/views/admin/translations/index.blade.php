@@ -1,0 +1,2 @@
+<x-app-layout><x-slot name="header"><div class="flex justify-between"><h2 class="font-semibold text-xl">Translations</h2><a href="{{ route('admin.translations.create') }}">New</a></div></x-slot>
+<div class="p-6 bg-white max-w-7xl mx-auto mt-6 rounded shadow">@foreach($items as $item)<div class="border-b py-2"><a href="{{ route('admin.translations.edit',$item) }}">{{ $item->locale }} - {{ $item->translation_key }}</a></div>@endforeach {{ $items->links() }}</div></x-app-layout>
