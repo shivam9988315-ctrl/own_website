@@ -1,3 +1,46 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer components {
+    .admin-panel .bg-white {
+        @apply border border-white/10 bg-slate-900/80 text-slate-100 shadow-lg shadow-slate-950/30;
+    }
+
+    .admin-panel .text-gray-800 {
+        @apply text-slate-100;
+    }
+
+    .admin-panel .text-gray-700,
+    .admin-panel .text-gray-600,
+    .admin-panel .text-gray-500 {
+        @apply text-slate-300;
+    }
+
+    .admin-panel input,
+    .admin-panel select,
+    .admin-panel textarea {
+        @apply rounded-lg border border-white/15 bg-slate-950 text-slate-100 placeholder-slate-500 focus:border-indigo-400 focus:ring-indigo-400;
+    }
+
+    .admin-panel table {
+        @apply w-full overflow-hidden rounded-xl border border-white/10;
+    }
+
+    .admin-panel th {
+        @apply bg-slate-900 text-left text-xs font-semibold uppercase tracking-wide text-slate-300;
+    }
+
+    .admin-panel th,
+    .admin-panel td {
+        @apply px-4 py-3;
+    }
+
+    .admin-panel tr {
+        @apply border-b border-white/10;
+    }
+
+    .admin-panel a {
+        @apply transition;
+    }
+}
